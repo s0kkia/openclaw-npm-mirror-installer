@@ -18,4 +18,4 @@ if [[ ! -s "$installer" ]]; then
   exit 65
 fi
 
-exec bash "$installer" "$@"
+bash "$installer" "$@"
